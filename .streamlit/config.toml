@@ -1,0 +1,6 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+# Visitors see a short message, and the details stay in the server log.
+showErrorDetails = "none"

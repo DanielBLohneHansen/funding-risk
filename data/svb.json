@@ -1,0 +1,47 @@
+{
+  "units": "USD billions; durations in years; shares and yields as decimals",
+  "sources": {
+    "q4_2021_release": "https://www.sec.gov/Archives/edgar/data/719739/000071973922000007/q421earningsrelease_991.htm",
+    "q4_2022_release": "https://uk.marketscreener.com/quote/stock/SVB-FINANCIAL-GROUP-10840/news/SVB-FINANCIAL-ANNOUNCES-2022-FOURTH-QUARTER-FINANCIAL-RESULTS-Form-8-K-42771839",
+    "form_10k_2022": "https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/sivb-20221231.htm",
+    "fed_review": "https://www.federalreserve.gov/publications/2023-April-SVB-Evolution-of-Silicon-Valley-Bank.htm",
+    "q3_2021_10q": "https://s201.q4cdn.com/589201576/files/doc_financials/2021/q3/bea66106-f35d-4fce-bf2c-f9fe222b30f8.pdf",
+    "deposit_franchise": "https://pages.stern.nyu.edu/pschnabl/research/DSSW.pdf",
+    "outflow_rates": "https://www.law.cornell.edu/cfr/text/12/249.32",
+    "yields_2y_10y": "https://investinglive.com/news/major-2y-10y-yields-w-japan-the-exception-moved-higher-in-2022-as-cb-shifted-policy-20221230/",
+    "yields_5y": "https://www.macrotrends.net/2522/5-year-treasury-bond-rate-yield-chart"
+  },
+  "snapshots": {
+    "2021": {
+      "cash": 14.586,
+      "afs_cost": 27.370, "afs_fair": 27.221, "afs_duration": 3.5,
+      "htm_cost": 98.195, "htm_fair": 97.227, "htm_duration": 4.1,
+      "total_assets": 211.478, "deposits": 189.203, "equity": 16.236, "uninsured_share": 0.94, "htm_mortgage_share": 0.733
+    },
+    "2022": {
+      "cash": 13.803,
+      "afs_cost": 28.602, "afs_fair": 26.069, "afs_duration": 3.6,
+      "htm_cost": 91.321, "htm_fair": 76.169, "htm_duration": 6.2,
+      "total_assets": 211.793, "deposits": 173.1, "equity": 16.004, "uninsured_share": 0.94, "htm_mortgage_share": 0.733
+    }
+  },
+  "swaps_2021": {"notional": 10.7, "afs_duration_after_swaps": 2.4},
+  "yields": {
+    "2021": {"2": 0.0074, "5": 0.0126, "10": 0.0151},
+    "2022": {"2": 0.0443, "5": 0.0399, "10": 0.0388}
+  },
+  "deposit_franchise": {
+    "decay": 0.10,
+    "2021": {"insured": {"beta": 0.22, "cost": 0.01494}, "uninsured": {"beta": 0.33, "cost": 0.00954}},
+    "2022": {"insured": {"beta": 0.11, "cost": 0.01494}, "uninsured": {"beta": 0.37, "cost": 0.00954}}
+  },
+  "fed_funds_rise_2022": 0.0425,
+  "run_2023": {"outflow_9_march": 40.0, "expected_10_march": 100.0},
+  "notes": {
+    "equity": "SVB Financial Group stockholders' equity, including preferred stock, before noncontrolling interests.",
+    "uninsured_share": "The Fed's 94% is for year-end 2022. It is reused for 2021 as an approximation.",
+    "htm_mortgage_share": "Agency MBS and CMOs as a share of held-to-maturity amortized cost at 30 September 2021. Reused for both year-ends.",
+    "deposit_franchise": "Industry averages from Drechsler, Savov, Schnabl and Wang, not SVB's own. Their estimates are for December 2021 and February 2023.",
+    "run_2023": "The Fed says 'over $40 billion' and 'over $100 billion', so both are lower bounds."
+  }
+}

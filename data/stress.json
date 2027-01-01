@@ -1,0 +1,10 @@
+{
+  "blackstone": {"loan_price": 60.0, "reserve_usd_bn": 1.0},
+  "svb": {"rate_rise": 0.02, "uninsured_outflow": 0.25},
+  "notes": {
+    "loan_price": "The average US leveraged loan hit 63.29 on 17 December 2008 (SIFMA, US Research Quarterly Q4 2008: https://www.sifma.org/wp-content/uploads/2017/05/us-research-quarterly-2008-q4.pdf).",
+    "reserve_usd_bn": "The buyers' own choice. 1.0 is the team's recommendation.",
+    "rate_rise": "A common size for a parallel rate shock.",
+    "uninsured_outflow": "US liquidity rules use 25% for uninsured operational deposits and 40% for other uninsured corporate deposits (12 CFR 249.32). This is the milder one."
+  }
+}
